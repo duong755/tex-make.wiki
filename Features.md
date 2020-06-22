@@ -33,9 +33,9 @@ TeX Make has also prepared mulitple-file document for you.
 
 TeX allows you to split your document into smaller files. `\input{}`, `subfiles` package, `standalone` package... are some of the splitting methods. TeX Make has chosen `standalone` because of its flexibility.
 
-With `standalone` package, each sub-file is a completed document, which means it contains `\documentclass`, preambles (declaration of packages that it uses) and the `document` environment. You can nested sub-files as much as you want.
+With `standalone` package, each subfile is a completed document, which means it contains `\documentclass`, preambles (declaration of packages that it uses) and the `document` environment. You can nested subfiles as much as you want.
 
-You can compile these sub-file only. For example, this template split the document into 3 files:
+You can compile these sub-file only. For example, this template splits the document into 3 files:
 -   `main.tex`
 -   `chapter0/chapter0.tex`
 -   `chapter1/chapter1.tex`
@@ -51,9 +51,9 @@ make chapter0/chapter0.pdf.o
 # ---
 
 # Windows
-.\make chapter0/chapter0.pdf
+.\make chapter0\chapter0.pdf
 # or
-.\make chapter0/chapter0.pdf.o
+.\make chapter0\chapter0.pdf.o
 ```
 
 In case you want to output `.ps` or `.dvi` files, just replace the `.pdf` with `.ps` or `.dvi`.
@@ -119,7 +119,17 @@ To format specific file:
 make chapter0/chapter0.format
 
 # Windows
-.\make chapter0/chapter0.format
+.\make chapter0\chapter0.format
+```
+
+While formatting, `latexindent.pl` generates `.bak` files. To remove these files:
+
+```shell
+# Linux/Mac
+make cleanbak
+
+# Windows
+.\make cleanbak
 ```
 
 ### Linting
