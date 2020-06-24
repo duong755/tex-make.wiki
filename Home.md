@@ -25,7 +25,7 @@ Feel free to create an issue in case you want to suggest new feature.
 I ([Ngo Quang Duong](https://github.com/duong755)), would like to thank to the creators, maintainers of the open source projects:
 -   Git
 -   TeX Live
--   `latexindent.pl`
+-   latexindent.pl
 -   ChkTeX
 -   GNU Makefile
 
