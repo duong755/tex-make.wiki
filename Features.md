@@ -106,10 +106,10 @@ To format all TeX files in the project:
 
 ```shell
 # Linux/Mac
-make formatall
+make format
 
 # Windows
-.\make formatall
+.\make format
 ```
 
 To format specific file:
@@ -150,4 +150,14 @@ make chktex
 
 # Windows
 .\make chktex
+```
+
+To lint a specific file:
+
+```shell
+# Linux/Mac
+make chapter0/chapter0.lint
+
+# Windows
+.\make chapter0/chapter0.lint
 ```
