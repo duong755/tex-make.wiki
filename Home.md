@@ -28,5 +28,6 @@ I ([Ngo Quang Duong](https://github.com/duong755)), would like to thank to the c
 -   latexindent.pl
 -   ChkTeX
 -   GNU Makefile
+-   PowerShell
 
 Without them, this little project won't exist.
