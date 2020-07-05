@@ -10,17 +10,7 @@ Follow the following steps
 
 3. Use `cd` command to move to the directory that contains the template.
 
-4. Update the `.cls` file
-
-```shell
-# Linux/Mac
-make updatecls
-
-# Windows
-.\make updatecls
-```
-
-5. Build PDF
+4. Build PDF
 
 ```shell
 # Linux/Mac
@@ -36,7 +26,7 @@ make main.pdf.o
 
 This should build PDF without any error. After this proccess, you can view the PDF in your PDF viewer (Acrobat Reader, Evince, Google Chrome, Foxit Reader...)
 
-6. Build and preview PDF
+5. Build and preview PDF
 
 In the `$HOME` directory, create a `.latexmkrc` with the following content:
 
